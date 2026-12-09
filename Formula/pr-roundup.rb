@@ -1,25 +1,25 @@
 class PrRoundup < Formula
   desc "A local page that groups your open pull requests by tag and copies them for Slack"
   homepage "https://github.com/quodlibetor/pr-roundup"
-  version "0.0.1"
+  version "0.0.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.1/pr-roundup-aarch64-apple-darwin.tar.xz"
-      sha256 "77104d6be03a7868d1830ec691212ba69d984db9d448420fbabe08a53623a3ad"
+      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.2/pr-roundup-aarch64-apple-darwin.tar.xz"
+      sha256 "5a9c53f7ce2eef8ac4d049511d47873d5dfcd5652092165d5154d6fb2237268f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.1/pr-roundup-x86_64-apple-darwin.tar.xz"
-      sha256 "d49973455f8f13bbf91c3208697fdf0abe2c091d02ac1b6e63a3d8e858cca974"
+      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.2/pr-roundup-x86_64-apple-darwin.tar.xz"
+      sha256 "edd0ff4b0f4d672080e89a871afda72ccfc0cb1c9fcbf009591f64e75fd61c83"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.1/pr-roundup-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "61b522b1e11e55c7327d2887f655ed323e7e1a0ae721340b75c697ec3aaa42e9"
+      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.2/pr-roundup-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c3f42aefae091f69f1c043cc9281b852a7d4c8dfdcd6e0ed18bf890252a6e464"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.1/pr-roundup-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bee4c20b427d2c195ae1136a2e5e022a4ea6ee4a4ae1c19a94b6f9be7fb6f42e"
+      url "https://github.com/quodlibetor/pr-roundup/releases/download/v0.0.2/pr-roundup-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8263d7ed12c6af2e562e2d836bc5797b535fc05126da4139a3ed21b5d367c286"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
