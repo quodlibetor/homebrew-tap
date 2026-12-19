@@ -1,25 +1,25 @@
 class Flock < Formula
   desc "Run a command while holding an atomic, OS-managed, death-safe file lock"
   homepage "https://github.com/quodlibetor/flock"
-  version "0.0.7"
+  version "0.0.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/flock/releases/download/v0.0.7/flock-aarch64-apple-darwin.tar.xz"
-      sha256 "ebb242a838b5a680793ab053dc6b8f1dabaaad6582c61888eb163efc55f1df38"
+      url "https://github.com/quodlibetor/flock/releases/download/v0.0.8/flock-aarch64-apple-darwin.tar.xz"
+      sha256 "b3e3633ac7f7e535021b4490a66230f78f8f3f5fa114d9776dbd95544273a14a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/flock/releases/download/v0.0.7/flock-x86_64-apple-darwin.tar.xz"
-      sha256 "600c922b586fad91027a48e93b7efab908652b2b6c3443c4b35cad134728c509"
+      url "https://github.com/quodlibetor/flock/releases/download/v0.0.8/flock-x86_64-apple-darwin.tar.xz"
+      sha256 "d1b9ec6a2e38f404fa6171994e2a11bce68725cf8af39fd4e8c7bd9341958c29"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/flock/releases/download/v0.0.7/flock-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b0684b4c72ee7773e3ae8cf5f5f6050aaa07d8ac8018c4a3f6b30e6aba92e690"
+      url "https://github.com/quodlibetor/flock/releases/download/v0.0.8/flock-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "60e9450683c8e09605808f66365b16b98738f2e5a85da0bb0575bfbbe0aed636"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/flock/releases/download/v0.0.7/flock-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8125fca6789b152f68fb9daea9bde2893badb828f83e9d40c7f4944f60398c39"
+      url "https://github.com/quodlibetor/flock/releases/download/v0.0.8/flock-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "de89597484ac2d757769640332f25df26757c261e9355a1936b019dd4ced1ef2"
     end
   end
   license "MIT, APACHE-2.0"
