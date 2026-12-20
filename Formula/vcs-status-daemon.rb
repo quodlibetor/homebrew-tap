@@ -1,25 +1,25 @@
 class VcsStatusDaemon < Formula
   desc "A tool that caches VCS (jj/git) status so your shell prompt can be fast"
   homepage "https://github.com/quodlibetor/vcs-status-daemon"
-  version "0.0.15"
+  version "0.0.17"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.15/vcs-status-daemon-aarch64-apple-darwin.tar.xz"
-      sha256 "a15687e437cf0def72d649368517b59a4e126d2d3f481a15d83c7424e0e997b8"
+      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.17/vcs-status-daemon-aarch64-apple-darwin.tar.xz"
+      sha256 "bf98cdf4f32b682a02bff6c2e7fa3200b4b812cec6f663ede52349ac98b6d453"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.15/vcs-status-daemon-x86_64-apple-darwin.tar.xz"
-      sha256 "30a604c487007b40aaba64975d2fe6675ec2b8b4a4dbc5f75b0bcc3bd7a564b0"
+      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.17/vcs-status-daemon-x86_64-apple-darwin.tar.xz"
+      sha256 "d95f0a0e382bf9d4b53811f14f8080def7920ecb39795c2dc4f64255bfe41a90"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.15/vcs-status-daemon-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d8f2a91886bbfae3dd767b7b6439b3570130c091e0ec25238fe8e42f9a081eeb"
+      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.17/vcs-status-daemon-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3a29ad3ef2301bceda762c332609f8d22ad14beb93ccb9948c4c189cfbf0159b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.15/vcs-status-daemon-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f844836b2d82991bb7f5646a6f0dcae46f0f8de3baa3fb95b47ce4d8afeb6b80"
+      url "https://github.com/quodlibetor/vcs-status-daemon/releases/download/v0.0.17/vcs-status-daemon-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "92eecb44bbf7ab5f0cc8dc1b1e17b2a30508cc04b0a8a2c8ca52c86ef873d719"
     end
   end
 
@@ -48,10 +48,18 @@ class VcsStatusDaemon < Formula
   end
 
   def install
-    bin.install "vcs-status-daemon" if OS.mac? && Hardware::CPU.arm?
-    bin.install "vcs-status-daemon" if OS.mac? && Hardware::CPU.intel?
-    bin.install "vcs-status-daemon" if OS.linux? && Hardware::CPU.arm?
-    bin.install "vcs-status-daemon" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "vcs-status-daemon"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "vcs-status-daemon"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "vcs-status-daemon"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "vcs-status-daemon"
+    end
 
     install_binary_aliases!
 
