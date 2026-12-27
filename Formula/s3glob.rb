@@ -1,25 +1,25 @@
 class S3glob < Formula
   desc "A fast aws s3 ls and downloader that supports glob patterns"
   homepage "https://github.com/quodlibetor/s3glob"
-  version "0.4.19"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/s3glob/releases/download/v0.4.19/s3glob-aarch64-apple-darwin.tar.xz"
-      sha256 "56edccfc2400a134eb442faefa40e7eb224ae32c46ade7e9fe830d1606d5529e"
+      url "https://github.com/quodlibetor/s3glob/releases/download/v0.5.0/s3glob-aarch64-apple-darwin.tar.xz"
+      sha256 "61e415f79c9e7b7eb50dea561becdeb5b6bbef1fd0db5c38df1dbd420045129c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/s3glob/releases/download/v0.4.19/s3glob-x86_64-apple-darwin.tar.xz"
-      sha256 "24721d1795c52ff8e516921426725e6d48aed3191a661ad439c3bad161e92cfd"
+      url "https://github.com/quodlibetor/s3glob/releases/download/v0.5.0/s3glob-x86_64-apple-darwin.tar.xz"
+      sha256 "124e877041161885e33a0d922f232986d7f0dab8a6b820759b5753843848e128"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/s3glob/releases/download/v0.4.19/s3glob-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6395a4147f6ce2ec02d009d20f8092bdd59a23f66f4fdeea960063ca3cb1c5d8"
+      url "https://github.com/quodlibetor/s3glob/releases/download/v0.5.0/s3glob-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3ad4cfa7bc5ba299a716437c5810565ca7ef47e923c7c6bbc3565b5b47829291"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/s3glob/releases/download/v0.4.19/s3glob-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8ce41764df0fd4260e641c8608f8b9b53bc1b20aecef59d6af535e655b8159ae"
+      url "https://github.com/quodlibetor/s3glob/releases/download/v0.5.0/s3glob-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6ff45c87d15e7e78d408237230598fd9034d5fe202a175934208a96cc2f03240"
     end
   end
   license "MIT, APACHE-2.0"
