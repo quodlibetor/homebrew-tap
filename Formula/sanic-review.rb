@@ -1,25 +1,25 @@
 class SanicReview < Formula
   desc "Human-guided LLM review of GitHub PRs."
   homepage "https://github.com/quodlibetor/sanic-review"
-  version "0.0.4"
+  version "0.0.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.4/sanic-review-aarch64-apple-darwin.tar.xz"
-      sha256 "60e2947027c883277f6ea39ce0f2cfe7a05fc919f98eb0090bc641cc18c1d973"
+      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.6/sanic-review-aarch64-apple-darwin.tar.xz"
+      sha256 "c2815c3efe63a5460990f245fa654f4f5212c6bd2649019d7830bbc31c7835a9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.4/sanic-review-x86_64-apple-darwin.tar.xz"
-      sha256 "c25864fced00c7eafb4330f4e5be11d000b2505baf403ccd2614033ad0f5787a"
+      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.6/sanic-review-x86_64-apple-darwin.tar.xz"
+      sha256 "f902b0714e0a7346c91fcdeecbc1935ca7554afacedd75089a0f748bda62fc14"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.4/sanic-review-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "697734738269e3a27daa5ddcc7c23828906c1e267a6621f34e89ae5fd73e9b87"
+      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.6/sanic-review-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "38a8879ceb88838051e2e48cb9e9882b7c082f8a8e60ccf545a72786149fbebf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.4/sanic-review-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "db3712d10e3e02ba863cfab8bbd4258a00c12264138ce62a215faf43c61eb75f"
+      url "https://github.com/quodlibetor/sanic-review/releases/download/v0.0.6/sanic-review-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "110c29e54be435ed5e2cb0fec54dc5618921f6deb00aef5eb3624564ff9b2d0d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
